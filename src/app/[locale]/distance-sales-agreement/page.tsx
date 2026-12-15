@@ -26,7 +26,7 @@ export default function DistanceSalesAgreementPage() {
                             <p><strong>Unvan:</strong> Dönüşüm Medikal Ve Sağlık Hiz. Tic. Ltd. Şti. </p>
                             <p><strong>Adres:</strong> Kartaltpe Mah. Süvari Cad. No:10 İç Kapı No:21 TORKAM AVM OFİS Küçükçekmece/İSTANBUL</p>
                             <p><strong>Telefon:</strong> +90 553 280 82 73</p>
-                            <p><strong>E-posta:</strong> info@otocpap.com</p>
+                            <p><strong>E-posta:</strong> ibrahim@otocpap.com</p>
                             <p><strong>MERSİS / Vergi No:</strong> 3131410087</p>
                         </div>
                     </div>
