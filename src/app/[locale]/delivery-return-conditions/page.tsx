@@ -194,7 +194,7 @@ export default function DeliveryReturnConditionsPage() {
                             <ol className="space-y-3 text-gray-700">
                                 <li className="flex items-start">
                                     <span className="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0 text-sm font-bold">1</span>
-                                    <span>İade talebinizi <strong>info@otocpap.com</strong> adresine sipariş numaranız ile iletin.</span>
+                                    <span>İade talebinizi <strong>ibrahim@otocpap.com</strong> adresine sipariş numaranız ile iletin.</span>
                                 </li>
                                 <li className="flex items-start">
                                     <span className="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0 text-sm font-bold">2</span>
@@ -257,11 +257,11 @@ export default function DeliveryReturnConditionsPage() {
                         Her türlü soru, destek veya iade talepleriniz için:
                     </p>
                     <a
-                        href="mailto:info@otocpap.com"
+                        href="mailto:ibrahim@otocpap.com"
                         className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors"
                     >
                         <Mail className="w-5 h-5 mr-2" />
-                        info@otocpap.com
+                        ibrahim@otocpap.com
                     </a>
                 </section>
 
